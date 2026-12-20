@@ -1,0 +1,8 @@
+[package]
+name = "pharma-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Core pharmacy catalog and listing metadata for RS Pharmaceuticals, Durgapur"
+
+[dependencies]
