@@ -66,3 +66,36 @@
 | COCOMO II.2000 AI-Tools (2.47 mo, full 2 laptops) | $13 / 1,124 | $65 / 5,495 | **$78** | **6,620** | **79x** | **37x** | 97.31% |
 | COCOMO II.2000 Classical (3.06 mo, full 2 laptops) | $13 / 1,124 | $80 / 6,797 | **$93** | **7,921** | **66x** | **31x** | 96.78% |
 | Full 100% CapEx Upper Bound (3.7% of $941 / 80,000 INR) | $13 / 1,124 | $35 / 2,998 | **$48** | **4,122** | **127x** | **60x** | 98.32% |
+
+<!-- BEGIN_BRAIN_DATA_ADDENDUM -->
+
+---
+
+## Antigravity Brain Data & AI Session Telemetry (`COCOMO II.2000 AI-Tools Calibrated Addendum`)
+
+> Measured from `/home/userland/.gemini/antigravity-cli/brain` across **3** attributed AI session(s) and enriched via `gh` for `cyberia-org/rs-pharamaceuticals`.
+
+| Metric | Value |
+| :--- | ---: |
+| **GitHub Repository (`gh`)** | [`cyberia-org/rs-pharamaceuticals`](https://github.com/cyberia-org/rs-pharamaceuticals) (Public, `236 KB` on GitHub) |
+| **Primary Language (`gh`)** | `HTML` |
+| **Attributed AI Sessions** | **3** |
+| **Deduplicated Brain Data** | **0.64 MB** (`660.3 KB`) |
+| **Raw Brain On-Disk Footprint** | 1.02 MB (`1,041.8 KB`) |
+| **Estimated AI Tokens (`chars / 4`)** | **21,351** tokens |
+| **Recorded Tool Calls** | 0 |
+| **Brain Density (`KB / Code SLOC`)** | `1.61 KB/SLOC` (`51.9 tokens/SLOC`) |
+| **Brain-to-GitHub Repo Size Ratio** | `2.80x` |
+| **COCOMO II.2000 AI-Tools Calibrated Cost** | **$2,891** (`2,45,775 INR`, `0.26 PM`) |
+| **Brain-Weighted Pro LLM Allocation (0.76% share)** | **$3** (`227 INR`) |
+
+### Brain Data Category Breakdown (Deduplicated)
+
+| Brain Category | Size (KB) | Size (MB) | Share |
+| :--- | ---: | ---: | ---: |
+| Transcripts (`transcript_full.jsonl`) | 158.4 KB | 0.15 MB | 24.0% |
+| Steps, Tasks & Messages | 64.8 KB | 0.06 MB | 9.8% |
+| Scratch Scripts (`scratch/`) | 262.4 KB | 0.26 MB | 39.7% |
+| Artifacts & Media (`.md`, `.png`, `.jpg`) | 174.7 KB | 0.17 MB | 26.5% |
+
+<!-- END_BRAIN_DATA_ADDENDUM -->
