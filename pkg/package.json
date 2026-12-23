@@ -1,0 +1,17 @@
+{
+  "name": "pharma-wasm",
+  "type": "module",
+  "description": "WebAssembly bindings for RS Pharmaceuticals landing page",
+  "version": "0.1.0",
+  "license": "MIT",
+  "files": [
+    "pharma_wasm_bg.wasm",
+    "pharma_wasm.js",
+    "pharma_wasm.d.ts"
+  ],
+  "main": "pharma_wasm.js",
+  "types": "pharma_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
